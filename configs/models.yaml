@@ -1,0 +1,18 @@
+models:
+  - name: phi3:mini
+    display_name: "Phi-3 Mini"
+    ram_required_gb: 2.3
+    context_length: 4096
+    description: "Small, fast model. Best for quick tasks."
+
+  - name: mistral:7b-instruct-q4_0
+    display_name: "Mistral 7B Q4"
+    ram_required_gb: 4.1
+    context_length: 8192
+    description: "Balanced model. Good quality and speed."
+
+  - name: llama3:8b-instruct-q4_0
+    display_name: "LLaMA 3 8B Q4"
+    ram_required_gb: 4.7
+    context_length: 8192
+    description: "Best quality. Slower on CPU."

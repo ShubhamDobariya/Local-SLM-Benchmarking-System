@@ -1,0 +1,26 @@
+benchmark:
+  repeat_count: 3 # run each prompt N times, average the results
+  timeout_seconds: 120 # max wait per response
+  warmup_runs: 1 # run once before measuring (stabilizes CPU)
+  output_dir: "results/"
+
+prompts:
+  - id: "factual_simple"
+    text: "What is the capital of France?"
+    category: "factual"
+
+  - id: "factual_complex"
+    text: "Explain how the TCP/IP protocol works in simple terms."
+    category: "factual"
+
+  - id: "reasoning"
+    text: "If a train travels at 60 km/h and needs to cover 210 km, how long will it take? Show your reasoning."
+    category: "reasoning"
+
+  - id: "code_generation"
+    text: "Write a Python function that checks if a string is a palindrome."
+    category: "coding"
+
+  - id: "summarization"
+    text: "Summarize the key differences between SQL and NoSQL databases in 5 bullet points."
+    category: "summarization"

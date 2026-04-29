@@ -1,0 +1,99 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+*.egg-info/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+htmlcov/
+coverage.xml
+nosetests.xml
+
+# Virtual environments (project-specific)
+.localslmappvenv/
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# Local application settings
+local_settings.py
+
+# Logs
+logs/
+*.log
+
+# Databases
+*.sqlite3
+*.db
+
+# Results and generated outputs (large, generated)
+results/
+
+# Model artifacts / caches
+models/
+weights/
+*.ckpt
+*.pt
+*.bin
+
+# Ollama / local model caches
+.ollama/
+
+# Backend-specific
+backend/__pycache__/
+backend/*.pyc
+
+# Scripts and temporary files
+*.tmp
+*.swp
+
+# Python packaging
+*.egg-info/
+
+# Misc
+*.pyc
+*.pyo
+*.pyd
+
